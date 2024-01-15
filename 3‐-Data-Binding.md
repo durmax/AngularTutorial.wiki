@@ -1,10 +1,8 @@
-# 1- One and two way Data Binding
-
 https://www.edureka.co/blog/angular-data-binding/
 
 
-## One-way Data Binding
-- Interpolation or String Interpolation=> {{}}
+# One-way Data Binding
+## Interpolation or String Interpolation=> {{}}
 
 		<h1>{{title}}</h1>
 		2 * 2 = {{2 * 2}}
@@ -12,22 +10,23 @@ https://www.edureka.co/blog/angular-data-binding/
 
 
 
-- Property binding=> []
+## Property binding=> []
 
 		<div><img [src]="image"></div>
 			
 			
-- Event binding=>	()
+## Event binding=>	()
 
 		<button (click)="goBack()">Go back</button>
+      
+**Capture the data with dollar sign event:**
+
+		<input (input)="onUpdateServerName ($event)">
 		
 
-## Two-way Binding
+# Two-way Binding
 
 		<input [(ngModel)]="course.name" placeholder="name"/>
-      
-### capture the data with dollar sign event:
-                <input (input)="onUpdateServerName ($event)">
 
 
 ### Important: FormsModule is Required for Two-Way-Binding!
