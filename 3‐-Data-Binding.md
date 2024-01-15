@@ -21,7 +21,14 @@ https://www.edureka.co/blog/angular-data-binding/
       
 **Capture the data with dollar sign event:**
 
+In html:
+
 		<input (input)="onUpdateServerName ($event)">
+In the class:
+
+		onUpdateServerName (event: Event) {
+		this. serverName = (<HTMLInputElement>event.target).value;
+		}
 		
 
 # Two-way Binding
