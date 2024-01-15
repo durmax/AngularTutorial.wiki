@@ -25,6 +25,10 @@ https://www.edureka.co/blog/angular-data-binding/
 ## Two-way Binding
 
 		<input [(ngModel)]="course.name" placeholder="name"/>
+      
+### capture the data with dollar sign event:
+                <input (input)="onUpdateServerName ($event)">
+
 
 ### Important: FormsModule is Required for Two-Way-Binding!
 in the app.module.ts file:
