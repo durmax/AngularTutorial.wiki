@@ -3,7 +3,7 @@
 https://www.edureka.co/blog/angular-data-binding/
 
 
-* One-way Data Binding
+## One-way Data Binding
 - Interpolation or String Interpolation=> {{}}
 
 		<h1>{{title}}</h1>
@@ -22,7 +22,7 @@ https://www.edureka.co/blog/angular-data-binding/
 		<button (click)="goBack()">Go back</button>
 		
 
-- Two-way Binding
+## Two-way Binding
 
 		<input [(ngModel)]="course.name" placeholder="name"/>
 
