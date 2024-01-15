@@ -25,3 +25,7 @@ https://www.edureka.co/blog/angular-data-binding/
 - Two-way Binding
 
 		<input [(ngModel)]="course.name" placeholder="name"/>
+
+## Important: FormsModule is Required for Two-Way-Binding!
+in the app.module.ts file:
+import { FormsModule } from '@angular/forms';
