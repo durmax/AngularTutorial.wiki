@@ -18,6 +18,12 @@ https://www.edureka.co/blog/angular-data-binding/
 ## Event binding=>	()
 
 		<button (click)="goBack()">Go back</button>
+Or we can write an expiration between '':	
+	
+		<button
+		class="btn btn-primary"
+		[disabled]="username
+		(click)="username = ''">Reset User</button>
       
 **Capture the data with dollar sign event:**
 
