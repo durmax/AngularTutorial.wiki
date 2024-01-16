@@ -42,6 +42,6 @@ In the class:
 		<input [(ngModel)]="course.name" placeholder="name"/>
 
 
-### Important: FormsModule is Required for Two-Way-Binding!
+### Important: FormsModule is Required to use ngModel for in Two-Way-Binding!
 in the app.module.ts file:
 import { FormsModule } from '@angular/forms';
