@@ -10,12 +10,12 @@ https://www.edureka.co/blog/angular-data-binding/
 
 
 
-## Property binding=> []
+## Property binding=> []="expiration"
 
 		<div><img [src]="image"></div>
 			
 			
-## Event binding=>	()
+## Event binding=> ()="expiration"
 
 		<button (click)="goBack()">Go back</button>
 Or we can write an expiration between '':	
