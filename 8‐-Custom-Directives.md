@@ -1,7 +1,13 @@
-# Using Renderer2 _ Custom Directive
+# Using Renderer2
 
 ![1- Using Renderer2 _ Custom Directive](https://github.com/durmax/AngularTutorial/assets/66137962/dc657912-ab0a-4f91-b917-3c4197e810f0)
 
 https://angular.io/api/core/Renderer2
 
+# @HostListner
 
+![2- @HostListner](https://github.com/durmax/AngularTutorial/assets/66137962/5835f577-71d1-49ca-8ee9-93126b1b7c91)
+
+# @HostBinding
+
+![3- @HostBinding](https://github.com/durmax/AngularTutorial/assets/66137962/fce2de0f-97e3-43f9-9ed7-f75a943431d0)
