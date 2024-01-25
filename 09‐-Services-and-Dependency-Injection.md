@@ -17,3 +17,7 @@
 ## Inject Service in other service:
 ![image](https://github.com/durmax/AngularTutorial/assets/66137962/66fb75b1-44a2-496e-ada5-872043ec4d90)
 
+# Component Interaction with Services
+![Component Interaction with Services](https://github.com/durmax/AngularTutorial/assets/66137962/2416c1ac-d5e8-4aea-8df2-e40384cb1ceb)
+
+
