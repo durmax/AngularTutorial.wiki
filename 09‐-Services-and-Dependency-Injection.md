@@ -7,9 +7,13 @@
 ![image](https://github.com/durmax/AngularTutorial/assets/66137962/3e0bfe88-66cd-44e6-a057-1a9e5e4f0476)
 
 
-### To get an instance of AccountService from upper component, do **not** call it in **providers**:
+## To get an instance of AccountService from upper component, do **not** call it in **providers**:
 ![image](https://github.com/durmax/AngularTutorial/assets/66137962/370ab159-5b17-49d8-931e-1adf4e903eaf)
 
 
-### Inject Service in app.module.ts (highest level), all components use the same instance.
+## Inject Service in app.module.ts (highest level), all components use the same instance.
 ![image](https://github.com/durmax/AngularTutorial/assets/66137962/e88e7125-4973-4cb3-a2e0-13e51f7bcd07)
+
+## Inject Service in other service:
+![image](https://github.com/durmax/AngularTutorial/assets/66137962/66fb75b1-44a2-496e-ada5-872043ec4d90)
+
