@@ -1,5 +1,5 @@
 # create email service in app folder:
-$ng g s email
+`$ng g s email`
 
 # Service using Dependency Injection:
 
