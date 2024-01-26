@@ -20,9 +20,11 @@
 ![image](https://github.com/durmax/AngularTutorial/assets/66137962/1710e4dc-d2e9-47a4-84ab-28db223c8030)
 
 2- we can do that using html:
+
 ![image](https://github.com/durmax/AngularTutorial/assets/66137962/2fca4ce7-2f7b-455e-ae96-f27ddebafcd0)
 
 3- or using TS:
+
 ![image](https://github.com/durmax/AngularTutorial/assets/66137962/4a8a9446-f8cb-4c31-8fac-dd0de4e625e5)
 
 
