@@ -8,3 +8,9 @@
 # Using navigate
 ![image](https://github.com/durmax/AngularTutorial/assets/66137962/6bd1cf8d-5b21-41ff-af1b-78110d5c6725)
 
+# Fetching Route Parameters
+![image](https://github.com/durmax/AngularTutorial/assets/66137962/0566fa04-d67e-40ab-a964-08500040d5d8)
+![image](https://github.com/durmax/AngularTutorial/assets/66137962/fd8512a1-dbb1-41d4-a86f-17c7294d0f90)
+
+## Fetching Route Parameters Reactively
+![image](https://github.com/durmax/AngularTutorial/assets/66137962/b5af6669-4219-4bf4-a0ef-7817137ebeca)
