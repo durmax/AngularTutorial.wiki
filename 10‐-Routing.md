@@ -15,7 +15,7 @@
 ## Fetching Route Parameters Reactively
 ![image](https://github.com/durmax/AngularTutorial/assets/66137962/b5af6669-4219-4bf4-a0ef-7817137ebeca)
 
-# Passing Query Parameters and Fragments
+## Passing Query Parameters and Fragments
 1- add path:
 ![image](https://github.com/durmax/AngularTutorial/assets/66137962/1710e4dc-d2e9-47a4-84ab-28db223c8030)
 
@@ -26,5 +26,13 @@
 3- or using TS:
 
 ![image](https://github.com/durmax/AngularTutorial/assets/66137962/4a8a9446-f8cb-4c31-8fac-dd0de4e625e5)
+
+
+## Retrieving Query Parameters and Fragments
+
+![image](https://github.com/durmax/AngularTutorial/assets/66137962/75e8bcc0-ccc2-4667-a34f-b8433a55b6b7)
+
+![image](https://github.com/durmax/AngularTutorial/assets/66137962/3b56b399-0590-46ec-9e24-cbedcb298aad)
+
 
 
