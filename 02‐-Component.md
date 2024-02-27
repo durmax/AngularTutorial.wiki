@@ -8,7 +8,7 @@ $ ng g c calculator --skipTests
 
 
 ***************
-# Creating a New Component manualy
+# Manualy
 
 1- create folder in app, name it server
 
