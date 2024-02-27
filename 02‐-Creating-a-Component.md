@@ -1,10 +1,10 @@
 # cli
 
-$ ng generate component calculator --skipTests 
+`$ ng generate component calculator --skipTests `
 
 OR
 
-$ ng g c calculator --skipTests 
+`$ ng g c calculator --skipTests` 
 
 
 ***************
@@ -23,7 +23,6 @@ import { Component } from '@angular/core';
   templateUrl: './server.component.html',
  })
 export class ServerComponent {
-
 
 }
 
