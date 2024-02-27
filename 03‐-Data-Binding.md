@@ -22,7 +22,7 @@ Or we can write an expiration between '':
 	
 		<button
 		class="btn btn-primary"
-		[disabled]="username
+		[disabled]="username"
 		(click)="username = ''">Reset User</button>
       
 **Capture the data with dollar sign event:**
