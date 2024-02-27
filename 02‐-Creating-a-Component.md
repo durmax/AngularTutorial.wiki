@@ -18,16 +18,16 @@ OR
 
 import { Component } from '@angular/core';
 
-@Component({
+`@Component({`
 
-  selector: 'app-server',
+  `selector: 'app-server',`
 
-  templateUrl: './server.component.html',
- })
+  `templateUrl: './server.component.html',`
+ `})`
 
-export class ServerComponent {
+`export class ServerComponent {`
 
-}
+`}`
 
 
 4- register the new component in AppModule
