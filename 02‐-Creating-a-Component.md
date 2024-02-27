@@ -38,5 +38,7 @@ OR
 
 
 5- use component
-in the app.component.html
-add a selector 
+
+
+in the app.component.html (for example)
+add a selector.
