@@ -32,10 +32,9 @@ OR
 
 4- register the new component in AppModule
 
-import {serverComponent} from './server/server.component'
+`import {serverComponent} from './server/server.component'`
 
-declarations: AppComponent,
-			  serverComponent
+`declarations: AppComponent, serverComponent`
 
 
 5- use component
