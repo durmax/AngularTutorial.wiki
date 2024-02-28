@@ -4,9 +4,9 @@ https://www.youtube.com/watch?v=O8UxAgcF-ks&t=6s
 
 ![1](https://github.com/durmax/AngularTutorial/assets/66137962/4eec38f3-430a-490f-81f5-8dc15c95a679)
 -------------------------
-# ng-content
+# ng-content => Content Projection
+![image](https://github.com/durmax/AngularTutorial/assets/66137962/a6521afc-9af6-4419-9711-7f4823b83835)
 
-![image](https://github.com/durmax/AngularTutorial/assets/66137962/f34f6f07-41d4-46fe-807b-483527214d3a)
 
 In the template of ChildComponent, we have <ng-content></ng-content>. This is where the content from ParentComponent will be projected into the ChildComponent.
 
