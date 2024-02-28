@@ -4,7 +4,7 @@ https://www.youtube.com/watch?v=O8UxAgcF-ks&t=6s
 
 ![1](https://github.com/durmax/AngularTutorial/assets/66137962/4eec38f3-430a-490f-81f5-8dc15c95a679)
 -------------------------
-# ng-content => Content Projection
+# Content Projection
 ![image](https://github.com/durmax/AngularTutorial/assets/66137962/a6521afc-9af6-4419-9711-7f4823b83835)
 
 
