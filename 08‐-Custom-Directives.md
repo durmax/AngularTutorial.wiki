@@ -17,5 +17,7 @@ https://angular.io/api/core/Renderer2
 
 In this example, the get valid() function serves as a getter method, and it will be called to determine the value of the 'valid' class binding. The this.control.valid expression is evaluated within the getter function.
 
+Depending on the value of `this.control.valid`, Angular adds or removes the valid class from the host element automatically.
+
 ## attributes, prefixed by attr.
 `@HostBinding('attr.data-custom-attribute') customAttribute = 'example-value';`
