@@ -1,6 +1,6 @@
 https://www.youtube.com/watch?v=O8UxAgcF-ks&t=6s
 
-# ElenentRef
+# ElementRef
 
 # ViewChild
 
