@@ -14,6 +14,9 @@ In the template of ChildComponent, we have <ng-content></ng-content>. This is wh
 
 
 # ContentChild
-used to access elements or directives that are projected into a parent component's content area using `ng-content`
+- used to get the first element or directive matching the selector from the content projected into a component using `ng-content`.
 
 ![5- ContentChild](https://github.com/durmax/AngularTutorial/assets/66137962/5cc7442c-2d74-4a9f-a337-53198ad2b24e)
+
+- get a reference to the first <p> element projected into this component
+![Screenshot 2024-02-29 103332](https://github.com/durmax/AngularTutorial/assets/66137962/73c32380-7f26-4f27-8164-fc493c69cc9c)
