@@ -1,5 +1,7 @@
 https://www.youtube.com/watch?v=O8UxAgcF-ks&t=6s
 
+# ElenentRef
+
 # ViewChild
 
 ![1](https://github.com/durmax/AngularTutorial/assets/66137962/4eec38f3-430a-490f-81f5-8dc15c95a679)
