@@ -20,3 +20,5 @@ In the template of ChildComponent, we have <ng-content></ng-content>. This is wh
 
 - get a reference to the first `<p>` element projected into this component
 ![Screenshot 2024-02-29 103332](https://github.com/durmax/AngularTutorial/assets/66137962/73c32380-7f26-4f27-8164-fc493c69cc9c)
+
+https://blog.stackademic.com/contentchild-in-angular-d5c96ef9164a
