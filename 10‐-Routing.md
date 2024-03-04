@@ -37,5 +37,5 @@
 
 ![image](https://github.com/durmax/AngularTutorial/assets/66137962/3b56b399-0590-46ec-9e24-cbedcb298aad)
 
-
-
+## Guards
+https://www.angulartraining.com/daily-newsletter/how-to-use-angular-route-guards/
