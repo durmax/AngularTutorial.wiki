@@ -3,9 +3,7 @@
 ![1- What is Directive](https://github.com/durmax/AngularTutorial/assets/66137962/e0d72eed-bda6-4f16-b7b3-9d4f514ec1d4)
 
 # ngFor
-
-![2- ngFor](https://github.com/durmax/AngularTutorial/assets/66137962/41367d86-00a5-45d9-978f-d0a5afcdbab8)
-
+![image](https://github.com/durmax/AngularTutorial/assets/66137962/f77933a8-fea1-4b58-94d0-13c79fec3bb6)
 
 # ngStyle
 
