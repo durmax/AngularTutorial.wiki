@@ -1,5 +1,7 @@
 https://www.edureka.co/blog/angular-data-binding/
 
+https://angular.dev/guide/templates
+
 
 # One-way Data Binding
 ## Interpolation or String Interpolation=> {{}}
@@ -12,7 +14,11 @@ https://www.edureka.co/blog/angular-data-binding/
 
 ## Property binding=> []="expiration"
 
-		<div><img [src]="image"></div>
+		`<div><img [src]="image"></div>`
+----
+`[class.sale]="onSale"`
+
+Angular adds the class when the bound expression, onSale is truthy, and it removes the class when the expression is falsy—with the exception of undefined.
 			
 			
 ## Event binding=> ()="expiration"
@@ -39,6 +45,13 @@ In the class:
 
 # Two-way Binding
 
+## syntax
+
+https://angular.dev/guide/templates/two-way-binding
+
+`<app-sizer [(size)]="fontSizePx"></app-sizer>`
+
+## in forms
 		<input [(ngModel)]="course.name" placeholder="name"/>
 
 
