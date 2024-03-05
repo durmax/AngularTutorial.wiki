@@ -1,3 +1,4 @@
+# Form control and form group
 https://www.youtube.com/watch?v=TOyXHqL3MoM
 
 ![image](https://github.com/durmax/AngularTutorial/assets/66137962/343ab7bf-669e-424b-a7a6-b14d842609a4)
@@ -9,3 +10,8 @@ https://www.youtube.com/watch?v=TOyXHqL3MoM
 
 
 ![image](https://github.com/durmax/AngularTutorial/assets/66137962/0b84e63e-76d1-49dc-80d7-64d69e2d3d4a)
+
+
+# FormBulder
+
+![image](https://github.com/durmax/AngularTutorial/assets/66137962/1ced7a64-fc1f-4a30-9af2-88c0086bcd14)
